@@ -84,7 +84,7 @@ class MainActivity : Activity() {
         outer.addView(count)
         search = EditText(this).apply {
             hint = "Pesquisar no histórico..."
-            singleLine = true
+            setSingleLine(true)
         }
         outer.addView(search)
         val actions = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
